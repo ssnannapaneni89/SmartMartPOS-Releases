@@ -1,0 +1,2 @@
+8872db0b45c624e55d0e2b490e735647d1209543b936921308eab674d349dffc *SmartMart_Setup.exe
+ac318ad6dda85bcbfcd402caa4285e00b03ff20a1a8dffb7576856563c773ae1 *SmartMart-win-x64-v0.8.0.zip
